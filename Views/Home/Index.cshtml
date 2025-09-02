@@ -1,0 +1,53 @@
+﻿@model AIinRobotics.Models.IndexViewModel
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<div class="jumbotron text-center">
+    <h2>Welcome to the Future of AI and Robotics</h2>
+    <p>Explore the advancements in generative technologies and autonomous systems.</p>
+        <div class="row">
+        <div class="col-md-6">
+            <div class="card-dashboard">
+                <h3>🤖 Robot & Space news&trend Analysis</h3>
+                <img src="@Model.RobotVisionImage" class="img-fluid rounded" alt="Robot Vision" />
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card-dashboard">
+                <h3>📊 드론 및 기타 IoT 관련 화면</h3>
+                <ul>
+                    @foreach (var metric in Model.PerformanceMetrics)
+                    {
+                        <li>@metric.Key: @metric.Value%</li>
+                    }
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mt-4">
+        <div class="col-md-4">
+            <div class="card-dashboard text-center">
+                <h4>🛰️ 무자본 창업 AI 서비스</h4>
+                <p>High-precision sensors for AI robotics</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card-dashboard text-center">
+                <h4>🧠 AI in Cloud</h4>
+                <p>Machine learning & reinforcement learning</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card-dashboard text-center">
+                <h4>📡 ????????</h4>
+                <p>Realtime telemetry & network control</p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+

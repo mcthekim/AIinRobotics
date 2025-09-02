@@ -1,0 +1,50 @@
+@model AIinRobotics.Models.DashboardViewModel
+
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="stars"></div>
+
+<h2 class="mb-4 gradient-text">🌌 AI Robotics Dashboard</h2>
+
+<div class="row">
+    <div class="col-md-6">
+        <div class="card-dashboard">
+            <h3>🤖 Robot Vision</h3>
+            <img src="@Model.RobotVisionImage" class="img-fluid rounded" alt="Robot Vision" />
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card-dashboard">
+            <h3>📊 Performance Metrics</h3>
+            <ul>
+                @foreach (var metric in Model.PerformanceMetrics)
+                {
+                    <li>@metric.Key: @metric.Value%</li>
+                }
+            </ul>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-4">
+    <div class="col-md-4">
+        <div class="card-dashboard text-center">
+            <h4>🛰️ Sensors</h4>
+            <p>High-precision sensors for AI robotics</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card-dashboard text-center">
+            <h4>🧠 AI Algorithms</h4>
+            <p>Machine learning & reinforcement learning</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card-dashboard text-center">
+            <h4>📡 Communication</h4>
+            <p>Realtime telemetry & network control</p>
+        </div>
+    </div>
+</div>

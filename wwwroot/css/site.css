@@ -1,0 +1,71 @@
+body {
+    background: linear-gradient(135deg, #0b0f2b, #1c1f45);
+    color: #e0e0e0;
+    font-family: 'Segoe UI', sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+}
+
+.stars {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('https://images.unsplash.com/photo-1514924013411-cbf20f379d3b?auto=format&fit=crop&w=1920&q=80') repeat;
+    animation: moveStars 120s linear infinite;
+    opacity: 0.3;
+    z-index: -1;
+}
+
+@keyframes moveStars {
+    0% { background-position: 0 0; }
+    100% { background-position: -10000px 10000px; }
+}
+
+header h1 {
+    font-size: 3rem;
+    text-align: center;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+    color: #0dcaf0;
+    margin-bottom: 30px;
+}
+
+footer p {
+    font-size: 1rem;
+    color: #0dcaf0;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: #0dcaf0;
+    text-decoration: none;
+    margin: 0 8px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #6610f2;
+}
+
+.card-dashboard {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(13,202,240,0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-dashboard:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px rgba(13,202,240,0.7);
+}
+
+.gradient-text {
+    background: linear-gradient(90deg, #0dcaf0, #6610f2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
